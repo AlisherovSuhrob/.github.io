@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест скорости ввода</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-card">
+        <h1>Введите цифры:</h1>
+        <div id="captcha-display" class="captcha">Нажми 'N'</div>
+        
+        <input type="text" id="user-input" placeholder="Сюда..." autocomplete="off">
+        
+        <div class="stats">
+            <p>Последний результат: <span id="timer">0.00</span> сек.</p>
+            <p>Рекорд: <span id="best-score">--</span> сек.</p>
+        </div>
+
+        <!-- Место для истории ошибок -->
+        <div id="last-attempt" style="min-height: 50px; margin-top: 15px;"></div>
+        
+        <button id="start-btn">Начать заново</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

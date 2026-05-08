@@ -1,0 +1,59 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #2f3542;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+.game-card {
+    background: #3f4452;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 300px;
+}
+
+.captcha {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    margin: 20px 0;
+    color: #eccc68;
+    background: #222;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    text-align: center;
+}
+
+.stats {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ced6e0;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #2ed573;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover { background: #7bed9f; }
